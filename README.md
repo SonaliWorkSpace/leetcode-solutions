@@ -14,11 +14,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0224-basic-calculator](https://github.com/SonaliWorkSpace/leetcode-solutions/tree/master/0224-basic-calculator) |
+| [1903-largest-odd-number-in-string](https://github.com/SonaliWorkSpace/leetcode-solutions/tree/master/1903-largest-odd-number-in-string) |
 ## String
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/SonaliWorkSpace/leetcode-solutions/tree/master/0125-valid-palindrome) |
 | [0224-basic-calculator](https://github.com/SonaliWorkSpace/leetcode-solutions/tree/master/0224-basic-calculator) |
+| [1903-largest-odd-number-in-string](https://github.com/SonaliWorkSpace/leetcode-solutions/tree/master/1903-largest-odd-number-in-string) |
 ## Recursion
 |  |
 | ------- |
@@ -145,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [1903-largest-odd-number-in-string](https://github.com/SonaliWorkSpace/leetcode-solutions/tree/master/1903-largest-odd-number-in-string) |
 | [2233-maximum-product-after-k-increments](https://github.com/SonaliWorkSpace/leetcode-solutions/tree/master/2233-maximum-product-after-k-increments) |
 ## Counting
 |  |
