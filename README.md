@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/SonaliWorkSpace/leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/SonaliWorkSpace/leetcode-solutions/tree/master/0344-reverse-string) |
 | [0451-sort-characters-by-frequency](https://github.com/SonaliWorkSpace/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
+| [0842-split-array-into-fibonacci-sequence](https://github.com/SonaliWorkSpace/leetcode-solutions/tree/master/0842-split-array-into-fibonacci-sequence) |
 | [1903-largest-odd-number-in-string](https://github.com/SonaliWorkSpace/leetcode-solutions/tree/master/1903-largest-odd-number-in-string) |
 ## Recursion
 |  |
@@ -192,4 +193,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/SonaliWorkSpace/leetcode-solutions/tree/master/0509-fibonacci-number) |
+## Backtracking
+|  |
+| ------- |
+| [0842-split-array-into-fibonacci-sequence](https://github.com/SonaliWorkSpace/leetcode-solutions/tree/master/0842-split-array-into-fibonacci-sequence) |
 <!---LeetCode Topics End-->
