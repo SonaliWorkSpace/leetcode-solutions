@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/SonaliWorkSpace/leetcode-solutions/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/SonaliWorkSpace/leetcode-solutions/tree/master/0229-majority-element-ii) |
 | [0239-sliding-window-maximum](https://github.com/SonaliWorkSpace/leetcode-solutions/tree/master/0239-sliding-window-maximum) |
+| [0485-max-consecutive-ones](https://github.com/SonaliWorkSpace/leetcode-solutions/tree/master/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/SonaliWorkSpace/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 | [2233-maximum-product-after-k-increments](https://github.com/SonaliWorkSpace/leetcode-solutions/tree/master/2233-maximum-product-after-k-increments) |
 ## Dynamic Programming
